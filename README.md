@@ -202,6 +202,25 @@ Areas Explored
 Blockchain Security · Smart Contracts · Formal Verification · Secure Systems
 
 # Professional Experience
+
+## Winter Intern — Walmart Centre for Advanced Data Analytics and Sustainable Intelligence, NIT Tiruchirappalli
+
+### December 2026 – Present · On-site | Department of Computer Applications
+
+Currently undertaking a research internship at the **National Institute of Technology, Tiruchirappalli (NIT Trichy)**, working on a research project titled **Water Quality Prediction Using Explainable Machine Learning.**
+
+### Key Contributions
+
+- Developing machine learning models for water quality prediction using Python and public water quality datasets.
+- Performing data preprocessing, exploratory data analysis, feature engineering, and dataset preparation.
+- Implementing machine learning approaches using Scikit-Learn and XGBoost for predictive modeling.
+- Evaluating model performance using appropriate validation strategies and evaluation metrics.
+- Applying SHAP (SHapley Additive exPlanations) to interpret model predictions and identify influential features.
+- Exploring deep learning approaches for water quality forecasting and improving prediction reliability.
+- Building practical research experience in Machine Learning, Explainable AI, Predictive Modeling, and Environmental Data Analytics under academic guidance.
+
+**Technologies:** Python · Pandas · NumPy · Scikit-Learn · XGBoost · SHAP · Machine Learning · Explainable AI · Deep Learning
+
 ## AI/ML Intern — Skill Set Go EduTech
 
 ### September 2026 – October 2026 · 1 month | Remote
