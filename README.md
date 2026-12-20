@@ -90,7 +90,80 @@ Git · GitHub · Jupyter · Google Colab · Docker
 
 Microsoft Azure · Render · Netlify
 
+
 # Featured Projects
+
+## AI-Based Traffic Density Estimation and Vehicle Counting
+
+Computer Vision · Object Detection · Multi-Object Tracking
+
+Developed an intelligent traffic monitoring system using **YOLOv8 and ByteTrack** to detect, track and count vehicles in images and video streams.
+
+### Key Features
+
+- Vehicle detection using YOLOv8
+- Multi-object tracking using ByteTrack
+- Vehicle counting and traffic density estimation
+- Image and video processing
+- Traffic-level classification
+- Downloadable CSV reports
+- Interactive Streamlit dashboard
+
+### Workflow
+
+**Traffic Images / Videos → Frame Extraction → YOLOv8 Detection → ByteTrack Tracking → Vehicle Counting → Traffic Density Estimation → CSV Report Generation**
+
+**Technologies:** Python · YOLOv8 · OpenCV · ByteTrack · Streamlit
+
+---
+
+## AI-Based Image Restoration Using Generative Deep Learning
+
+Generative AI · Deep Learning · Image Restoration
+
+Developed an image restoration pipeline combining a **Conditional Generative Adversarial Network (cGAN)** trained on synthetic degraded image pairs and a pretrained NAFNet model for motion deblurring.
+
+### Key Features
+
+- Synthetic degraded image pair generation
+- Conditional GAN-based image restoration
+- Pretrained NAFNet for motion deblurring
+- Comparison of restoration approaches
+- Quantitative evaluation using MAE and PSNR
+
+### Workflow
+
+**Input Images → Synthetic Degradation → Model Training → Image Restoration → Quality Evaluation → Restored Image Comparison**
+
+**Technologies:** Python · PyTorch · Conditional GAN · NAFNet · NumPy
+
+---
+
+## CivicSense AI – AI-Powered Civic Complaint Management System
+
+Artificial Intelligence · NLP · Full-Stack Development · Smart Governance
+
+Developed during a 36-hour national-level hackathon at NIT Tiruchirappalli, CivicSense AI is an intelligent civic grievance management platform that automates complaint classification, prioritization, duplicate detection and departmental routing.
+
+### Key Features
+
+- Sentiment analysis using DistilBERT
+- Semantic classification using Sentence-Transformers
+- Duplicate complaint detection
+- Automated complaint prioritization
+- Intelligent departmental routing
+- Complaint ID-based citizen tracking
+- Login-protected administrator dashboard
+- Analytics and location-based visualization
+
+### Workflow
+
+**Citizen Complaint → NLP Preprocessing → Sentiment Analysis → Semantic Classification → Duplicate Detection → Priority Assignment → Department Routing → Complaint Tracking & Analytics**
+
+**Technologies:** Python · DistilBERT · Sentence-Transformers · FastAPI · SQLite · HTML · CSS · JavaScript · Chart.js · Leaflet.js
+
+---
+
 ## AI-Based Crop Yield Prediction
 
 Machine Learning · Agriculture · Predictive Analytics
@@ -98,6 +171,7 @@ Machine Learning · Agriculture · Predictive Analytics
 An AI-driven agricultural decision-support system designed to estimate crop yield using **crop, soil, weather, and environmental data.**
 
 ### Key Features
+
 - Data cleaning and preprocessing
 - Exploratory data analysis
 - Agricultural feature engineering
@@ -113,13 +187,15 @@ An AI-driven agricultural decision-support system designed to estimate crop yiel
 
 **Technologies:** Python · Pandas · Scikit-Learn · Matplotlib · Seaborn
 
+---
+
 ## Oral Cancer Prediction
 
 Machine Learning · Healthcare · Classification
 
 An end-to-end machine learning classification system designed to identify **oral cancer risk** using health and lifestyle-related attributes.
 
-###  Models Explored
+### Models Explored
 
 Logistic Regression · Decision Tree · Random Forest
 
@@ -133,15 +209,17 @@ Accuracy · Precision · Recall · F1-Score · ROC-AUC · Confusion Matrix · 5-
 
 **Technologies:** Python · Pandas · Scikit-Learn · Matplotlib · Seaborn
 
+---
+
 ## Computer Vision & Image Processing
 
 Computer Vision · OpenCV · Feature Extraction
 
 Developed classical computer vision pipelines for **image analysis, feature extraction, object recognition, and image processing.**
 
-###  Processing Pipeline
+### Processing Pipeline
 
-Input Image → Preprocessing → Noise Reduction → Filtering → Edge Detection → Feature Extraction → Segmentation → Recognition / Analysis
+**Input Image → Preprocessing → Noise Reduction → Filtering → Edge Detection → Feature Extraction → Segmentation → Recognition / Analysis**
 
 ### Techniques Explored
 
@@ -149,41 +227,123 @@ Gaussian Filtering · Edge Detection · HOG · SIFT · ORB · Image Segmentation
 
 **Technologies:** Python · OpenCV · NumPy
 
+---
+
+## Automatic Document Scanner Using OpenCV
+
+Computer Vision · Image Processing · Document Automation
+
+Developed an automated document scanning system that transforms ordinary document photographs into scanned-style digital pages using image processing techniques.
+
+### Key Features
+
+- Document boundary detection
+- Canny edge detection and contour extraction
+- Perspective transformation
+- Document alignment and cropping
+- Adaptive thresholding
+- Image enhancement
+
+### Workflow
+
+**Input Image → Preprocessing → Edge Detection → Contour Extraction → Document Boundary Detection → Perspective Transformation → Image Enhancement → Scanned Document**
+
+**Technologies:** Python · OpenCV · NumPy
+
+---
+
 ## Role-Based Library Management System
 
-Web Development · Authentication · RBAC · CRUD · SQLite
+Web Development · Authentication · RBAC · CRUD
 
 A multi-page library management application designed around **role-based access control, authentication, structured workflows, and persistent application data.**
 
 ### Key Features
+
 - Administrator and student role separation
 - Authentication and session management
 - Protected application routes
 - Role-based CRUD operations
-- Persistent application data
+- LocalStorage-based JSON data management
 - Responsive multi-page interface
 - Production deployment
 
-**Technologies:** HTML · CSS · JavaScript · RBAC · SQLite
+### Workflow
 
-🔗 View Live Project https://library-management-system-zrdd.vercel.app/
+**User Authentication → Role Identification → Access Control → Protected Dashboard → Library Management Operations → Data Persistence**
+
+**Technologies:** HTML · CSS · JavaScript · RBAC · LocalStorage
+
+🔗 **View Live Project:** [Library Management System](https://library-management-system-zrdd.vercel.app/)
+
+---
+
+## Fine-Tuned Hugging Face Model
+
+Natural Language Processing · Transformer Models · Transfer Learning
+
+Fine-tuned a transformer-based language model for automated feedback analysis, categorization and sentiment analysis.
+
+### Key Features
+
+- Transformer-based language model fine-tuning
+- Text preprocessing and tokenization
+- Automated feedback categorization
+- Sentiment analysis
+- Model evaluation
+
+**Technologies:** Python · Hugging Face · Transformers · Pandas
+
+---
 
 # Research & Technical Exploration
 
+## Water Quality Prediction Using Explainable Machine Learning
+
+Machine Learning · Environmental Analytics · Time-Series Forecasting · Explainable AI
+
+Developing a machine learning-based water quality prediction system during a research internship at **NIT Tiruchirappalli**, focusing on multivariate time-series analysis, deep learning-based forecasting and explainable predictions.
+
+### Key Features
+
+- Water quality data preprocessing and cleaning
+- Time-series resampling and missing-value handling
+- Sequential data preparation
+- Feature selection and engineering
+- Deep learning-based forecasting
+- Model performance evaluation
+- Explainable machine learning for prediction interpretation
+
+### Workflow
+
+**Water Quality Dataset → Data Cleaning → Time-Series Resampling → Feature Engineering → Sequential Data Preparation → Model Development → Forecasting → Explainability & Evaluation**
+
+**Technologies:** Python · Pandas · NumPy · Scikit-Learn · TensorFlow · Keras
+
+---
+
 ## Deep Learning-Based Colon Tissue Recognition
 
-Worked on Deep Learning-Based Colon Tissue Recognition during a project internship at SASTRA University, gaining practical experience in medical image analysis and deep learning-based image classification.
+Worked on Deep Learning-Based Colon Tissue Recognition during a **project internship at SASTRA University**, gaining practical experience in medical image analysis and deep learning-based image classification using the NCT-CRC-HE-100K dataset.
 
 ### Technical Exposure
-- Dataset preparation and organization
-- Image preprocessing
-- Feature extraction
-- Image analysis
-- Deep learning model development
-- Image classification
-- Model training and evaluation
 
-Technologies: Python · PyTorch · Keras · OpenCV · Computer Vision
+- Dataset preparation and organization
+- Histopathological image preprocessing
+- EfficientNet-B3 transfer learning
+- Nine-class tissue classification
+- 5-fold stratified cross-validation
+- Model interpretation using Grad-CAM and SHAP
+- Model training and evaluation
+- Interactive prediction visualization using Streamlit
+
+### Workflow
+
+**Histopathological Dataset → Image Preprocessing → EfficientNet-B3 Transfer Learning → Model Training → Cross-Validation → Model Evaluation → Grad-CAM & SHAP Explainability → Tissue Classification**
+
+**Technologies:** Python · PyTorch · EfficientNet-B3 · Grad-CAM · SHAP · Streamlit
+
+---
 
 ## NLP & Transformer Models
 
@@ -191,15 +351,27 @@ Explored transformer-based NLP architectures using **Hugging Face Transformers.*
 
 ### Areas Explored
 
-Tokenization · Transfer Learning · Fine-Tuning · Text Classification · Sentiment Analysis · Transformer Architectures
+- Tokenization
+- Transfer Learning
+- Fine-Tuning
+- Text Classification
+- Sentiment Analysis
+- Transformer Architectures
+
+**Technologies:** Python · Hugging Face · Transformers · NLP
+
+---
 
 ## Blockchain & Smart Contract Security
 
 Explored **formal verification of smart contracts**, focusing on mathematically reasoning about contract behavior and identifying potential security vulnerabilities.
 
-Areas Explored
+### Areas Explored
 
-Blockchain Security · Smart Contracts · Formal Verification · Secure Systems
+- Blockchain Security
+- Smart Contracts
+- Formal Verification
+- Secure Systems
 
 # Professional Experience
 
